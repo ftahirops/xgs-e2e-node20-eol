@@ -1,0 +1,1 @@
+{"name":"xgs-e2e-node20-eol","version":"1.0.0","private":true,"main":"index.js","engines":{"node":"20.x || 22.x || 24.x"},"scripts":{"start":"node index.js","build":"node -e \"console.log('build-ok')\""}}
